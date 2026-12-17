@@ -17,8 +17,8 @@ let package = Package(
     ],
     targets: [
         .target(name: "LLVM"),
-        .target(name: "LLVM Triple", dependencies: ["LLVM"]),
-        .testTarget(name: "LLVM Triple Tests", dependencies: ["LLVM Triple"]),
+        .target(name: "LLVM Triple", dependencies: [.target(name: "LLVM")]),
+        .testTarget(name: "LLVM Triple Tests", dependencies: [.target(name: "LLVM Triple")]),
     ],
     swiftLanguageModes: [.v6]
 )

@@ -22,7 +22,7 @@ struct `LLVM.Triple Tests` {
         #expect(triple.architecture.rawValue == "arm64")
         #expect(triple.vendor.rawValue == "apple")
         #expect(triple.operatingSystem.name == "macosx")
-        #expect(triple.operatingSystem.version == "15.0")
+        #expect(triple.operatingSystem.version?.rawValue == "15.0")
         #expect(triple.environment == nil)
 
         let linux = try LLVM.Triple("x86_64-unknown-linux-gnu")

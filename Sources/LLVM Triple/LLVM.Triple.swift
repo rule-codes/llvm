@@ -56,15 +56,15 @@ extension LLVM {
                 return nil
             }
         }
-
-        public var rawValue: String {
-            let base = "\(architecture)-\(vendor)-\(operatingSystem)"
-            guard let environment else { return base }
-            return "\(base)-\(environment)"
-        }
     }
 }
 
 extension LLVM.Triple: CustomStringConvertible {
+    public var rawValue: String {
+        let base = "\(architecture)-\(vendor)-\(operatingSystem)"
+        guard let environment else { return base }
+        return "\(base)-\(environment)"
+    }
+
     public var description: String { rawValue }
 }
