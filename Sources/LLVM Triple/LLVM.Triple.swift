@@ -70,9 +70,23 @@ extension LLVM {
 
 extension LLVM.Triple: CustomStringConvertible {
     public var rawValue: String {
-        let base = "\(architecture)-\(vendor)-\(operatingSystem)"
-        guard let environment else { return base }
-        return "\(base)-\(environment)"
+        let os = operatingSystem
+        var capacity = architecture.description.utf8.count + vendor.description.utf8.count + os.name.utf8.count + 2
+        if let version = os.version { capacity += version.description.utf8.count }
+        if let environment { capacity += environment.description.utf8.count + 1 }
+        var result = ""
+        result.reserveCapacity(capacity)
+        result += architecture.description
+        result += "-"
+        result += vendor.description
+        result += "-"
+        result += os.name
+        if let version = os.version { result += version.description }
+        if let environment {
+            result += "-"
+            result += environment.description
+        }
+        return result
     }
 
     public var description: String { rawValue }
