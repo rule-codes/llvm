@@ -1,6 +1,6 @@
 extension LLVM.Triple.OperatingSystem {
 
-    @frozen public struct Version: Sendable, Equatable, Hashable, RawRepresentable {
+    @frozen public struct Version: Equatable, Hashable, RawRepresentable {
         public let rawValue: String
 
         public init(_ rawValue: String) throws(Error) {

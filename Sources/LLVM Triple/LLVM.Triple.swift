@@ -1,6 +1,6 @@
 extension LLVM {
 
-    @frozen public struct Triple: Sendable, Equatable, Hashable, RawRepresentable {
+    @frozen public struct Triple: Equatable, Hashable, RawRepresentable {
         public let architecture: Architecture
         public let vendor: Vendor
         public let operatingSystem: OperatingSystem

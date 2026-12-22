@@ -1,6 +1,6 @@
 extension LLVM.Triple {
 
-    @frozen public struct Environment: Sendable, Equatable, Hashable, RawRepresentable {
+    @frozen public struct Environment: Equatable, Hashable, RawRepresentable {
         public let rawValue: String
 
         public init(_ rawValue: String) throws(Error) {

@@ -1,6 +1,6 @@
 extension LLVM.Triple {
 
-    @frozen public struct Architecture: Sendable, Equatable, Hashable, RawRepresentable {
+    @frozen public struct Architecture: Equatable, Hashable, RawRepresentable {
         public let rawValue: String
 
         public init(_ rawValue: String) throws(Error) {
