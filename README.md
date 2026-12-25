@@ -1,4 +1,4 @@
-# llvm
+# llvm-publications
 
 The LLVM Project's publications as Swift types
 
@@ -8,9 +8,9 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/llvm", branch: "main")`
-- `.product(name: "LLVM", package: "llvm")`
-- `.product(name: "LLVM Triple", package: "llvm")`
+- `.package(url: "https://github.com/rule-codes/llvm-publications", branch: "main")`
+- `.product(name: "LLVM", package: "llvm-publications")`
+- `.product(name: "LLVM Triple", package: "llvm-publications")`
 
 ## Products
 

@@ -3,7 +3,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "llvm",
+    name: "llvm-publications",
     platforms: [
         .macOS(.v27),
         .iOS(.v27),
